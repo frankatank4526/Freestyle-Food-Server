@@ -1,34 +1,92 @@
 {
   
   "name": "freestyle-food-server",
+  
   "version": "1.0.0",
+  
   "description": "Node.js HTTP web server for Freestyle Food Project",
+  
   "keywords": [
-    "Node",
-    "REST",
-    "Freestyle",
-    "Food",
-    "HTTP",
-    "Web",
-    "Development"
+  
+    
+  "Node",
+  
+    
+  "REST",
+  
+    
+  "Freestyle",
+  
+    
+  "Food",
+  
+    
+  "HTTP",
+  
+    
+  "Web",
+  
+    
+  "Development"
+  
   ],
+  
   "homepage": "https://github.com/frankatank4526/Freestyle-Food-Server#readme",
+  
   "bugs": {
-    "url": "https://github.com/frankatank4526/Freestyle-Food-Server/issues"
+  
+    
+  "url": "https://github.com/frankatank4526/Freestyle-Food-Server/issues"
+  
   },
+  
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/frankatank4526/Freestyle-Food-Server.git"
+  
+    
+  "type": "git",
+  
+    
+  "url": "git+https://github.com/frankatank4526/Freestyle-Food-Server.git"
+  
   },
+  
   "license": "ISC",
+  
   "author": "Frank Glantz",
+  
   "type": "module",
+  
   "main": "index.js",
+  
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
+  
+    
+  "test": "echo \"Error: no test specified\" && exit 1",
+  
+    
+  "start": "node index.js"
+  
   },
+  
   "dependencies": {
-    "express": "^5.2.1"
+  
+    
+  "cors": "^2.8.6",
+  
+    
+  "dotenv": "^17.4.2",
+  
+    
+  "express": "^5.2.1",
+  
+    
+  "express-session": "^1.19.0",
+  
+    
+  "mongoose": "^9.4.1",
+  
+    
+  "uuid": "^14.0.0"
+  
   }
 }
