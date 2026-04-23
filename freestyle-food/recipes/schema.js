@@ -6,6 +6,8 @@ const recipeSchema = new mongoose.Schema( {
     strInstructions: String,
     strMealThumb: String,
     strYoutube: String,
+    //recipeType: String,
+
     strIngredient1: String,
     strIngredient2: String,
     strIngredient3: String,

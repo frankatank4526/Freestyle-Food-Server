@@ -4,6 +4,7 @@ import express from 'express';
 import cors from "cors";
 import mongoose from "mongoose";
 import UserRoutes from "./freestyle-food/users/routes.js";
+import RecipesRoutes from "./freestyle-food/recipes/routes.js";
 const CONNECTION_STRING = process.env.DATABASE_CONNECTION_STRING || "mongodb://127.0.0.1:27017/freestyle-food"
 mongoose.connect(CONNECTION_STRING);
 const app = express();
@@ -28,4 +29,5 @@ if (process.env.SERVER_ENV !== "development") {
 app.use(session(sessionOptions));
 app.use(express.json());
 UserRoutes(app);
+RecipesRoutes(app);
 app.listen(process.env.PORT || 4000);
